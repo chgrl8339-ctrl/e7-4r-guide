@@ -74,6 +74,7 @@
         { id: "p20", label: "Торгууль 3 удаа+ (-20)", pts: -20 }
       ],
       goFormBtn: "📩 Нэмэлт зөвлөгөө · виз мэдүүлэх хүсэлт илгээх →",
+      serviceNote: "✨ Манайх таны материалыг чанарын өндөр түвшинд бэлтгэж өгнө. Манайд хандаарай.",
       regTitle: "🗺️ 2025~2026 оны Бүс нутаг ба Хуваарилалт",
       regList: [
         { r: "Пусан (300)", d: "Дон-гү, Со-гү, Ёндо-гү" },
@@ -187,6 +188,7 @@
         { id: "p20", label: "3+ fines (-20)", pts: -20 }
       ],
       goFormBtn: "📩 Apply / Request Consultation via Messenger →",
+      serviceNote: "✨ We prepare your documents with the highest quality and care. Please contact us.",
       regTitle: "🗺️ 2025~2026 Target Regions & Quotas",
       regList: [
         { r: "Busan (300)", d: "Dong-gu, Seo-gu, Yeongdo-gu" },
@@ -300,6 +302,7 @@
         { id: "p20", label: "벌금 3회 이상 (-20)", pts: -20 }
       ],
       goFormBtn: "📩 추가 신청 · 상담 요청하기 (메신저) →",
+      serviceNote: "✨ 저희가 고객님의 서류를 높은 수준으로 정성껏 준비해 드립니다. 저희에게 문의해 주세요.",
       regTitle: "🗺️ 2025~2026년 사업지역 및 배정인원",
       regList: [
         { r: "부산 (300명)", d: "동구, 서구, 영도구" },
@@ -413,6 +416,7 @@
         { id: "p20", label: "Phạt tiền 3+ lần (-20)", pts: -20 }
       ],
       goFormBtn: "📩 Đăng ký tư vấn · nộp hồ sơ qua Messenger →",
+      serviceNote: "✨ Chúng tôi sẽ chuẩn bị hồ sơ cho bạn với chất lượng cao nhất. Hãy liên hệ với chúng tôi.",
       regTitle: "🗺️ Khu vực & Chỉ tiêu 2025~2026",
       regList: [
         { r: "Busan (300)", d: "Dong-gu, Seo-gu, Yeongdo-gu" },
@@ -526,6 +530,7 @@
         { id: "p20", label: "3+ штрафа (-20)", pts: -20 }
       ],
       goFormBtn: "📩 Подать заявку / консультацию в Messenger →",
+      serviceNote: "✨ Мы подготовим ваши документы на высоком уровне и с заботой. Обращайтесь к нам.",
       regTitle: "🗺️ Регионы и квоты 2025~2026",
       regList: [
         { r: "Пусан (300)", d: "Тон-гу, Со-гу, Ёндо-гу" },
@@ -639,6 +644,7 @@
         { id: "p20", label: "ဒဏ်ငွေ ၃ ကြိမ်+ (-၂၀)", pts: -20 }
       ],
       goFormBtn: "📩 Messenger မှတဆင့် လျှောက်ထားရန် →",
+      serviceNote: "✨ ကျွန်ုပ်တို့သည် သင်၏စာရွက်စာတမ်းများကို အရည်အသွေးအမြင့်ဆုံးဖြင့် ပြင်ဆင်ပေးပါမည်။ ကျွန်ုပ်တို့ထံ ဆက်သွယ်ပါ။",
       regTitle: "🗺️ ၂၀၂၅~၂၀၂၆ သတ်မှတ်ဒေသများနှင့် ဦးရေ",
       regList: [
         { r: "ဘူဆန် (၃၀၀)", d: "ဒုံဂူ၊ ဆောဂူ၊ ယောင်ဒိုဂူ" },
@@ -752,6 +758,7 @@
         { id: "p20", label: "জরিমানা ৩+ বার (-২০)", pts: -20 }
       ],
       goFormBtn: "📩 Messenger-এ আবেদন ও পরামর্শ পাঠান →",
+      serviceNote: "✨ আমরা আপনার কাগজপত্র সর্বোচ্চ মানের সাথে যত্নসহকারে প্রস্তুত করে দেব। আমাদের সাথে যোগাযোগ করুন।",
       regTitle: "🗺️ ২০২৫~২০২৬ নির্ধারিত অঞ্চল ও কোটা",
       regList: [
         { r: "বুসান (৩০০)", d: "দং-গু, স-গু, ইয়ংদো-গু" },
@@ -865,6 +872,7 @@
         { id: "p20", label: "Jarima 3+ marta (-20)", pts: -20 }
       ],
       goFormBtn: "📩 Messenger orqali ariza topshirish →",
+      serviceNote: "✨ Biz hujjatlaringizni yuqori sifatda tayyorlab beramiz. Bizga murojaat qiling.",
       regTitle: "🗺️ 2025~2026 Hududlar va kvotalar",
       regList: [
         { r: "Busan (300)", d: "Dong-gu, Seo-gu, Yeongdo-gu" },
@@ -978,6 +986,7 @@
         { id: "p20", label: "جرمانہ 3+ بار (-20)", pts: -20 }
       ],
       goFormBtn: "📩 Messenger کے ذریعے درخواست بھیجیں →",
+      serviceNote: "✨ ہم آپ کی دستاویزات اعلیٰ معیار کے ساتھ تیار کر کے دیں گے۔ ہم سے رابطہ کریں۔",
       regTitle: "🗺️ 2025~2026 علاقے اور کوٹہ",
       regList: [
         { r: "بوسان (300)", d: "ڈونگ-گو، سو-گو، یونگدو-گو" },
@@ -1132,6 +1141,7 @@
       });
       html += '</div>';
 
+      html += '<div class="tip-box" style="margin-bottom:12px;background:#eef5ff;border-color:#c6dafc;"><div style="font-size:14px;font-weight:700;color:#0b57d0;">' + esc(t.serviceNote) + '</div></div>';
       html += '<button id="goFormBtn" style="width:100%;padding:13px;border:none;border-radius:12px;background:#0b57d0;color:#fff;font-size:15px;font-weight:700;cursor:pointer;">' + esc(t.goFormBtn) + '</button>';
       html += '</div>';
     } else if (state.tab === 1) {
