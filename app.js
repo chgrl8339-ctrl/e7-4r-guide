@@ -1162,7 +1162,8 @@
         html += '</div><div class="req-desc" style="margin-top:4px;padding-left:29px;">' + esc(doc.d) + '</div></div>';
       });
       html += '</div>';
-      html += '<button id="goFormBtn2" style="margin-top:14px;width:100%;padding:13px;border:none;border-radius:12px;background:#0b57d0;color:#fff;font-size:15px;font-weight:700;cursor:pointer;">' + esc(t.goFormBtn) + '</button>';
+      html += '<div class="tip-box" style="margin-top:14px;margin-bottom:12px;background:#eef5ff;border-color:#c6dafc;"><div style="font-size:14px;font-weight:700;color:#0b57d0;">' + esc(t.serviceNote) + '</div></div>';
+      html += '<button id="goFormBtn2" style="width:100%;padding:13px;border:none;border-radius:12px;background:#0b57d0;color:#fff;font-size:15px;font-weight:700;cursor:pointer;">' + esc(t.goFormBtn) + '</button>';
       html += '</div>';
     } else {
       html += '<div class="panel"><h2>' + esc(t.formTitle) + '</h2><p class="muted">' + esc(t.formDesc) + '</p>';
@@ -1177,6 +1178,7 @@
       html += '</div></div>';
       html += '<label style="font-size:13.5px;font-weight:700;">' + esc(t.fNote) + '<textarea id="fNote" rows="2" placeholder="' + esc(t.fNotePh) + '" style="width:100%;margin-top:4px;padding:10px;border:1px solid #d4dfef;border-radius:10px;font-size:14px;font-family:inherit;"></textarea></label>';
       html += '<div id="formMsg" style="display:none;padding:10px 12px;border-radius:10px;font-size:13px;font-weight:600;"></div>';
+      html += '<div class="tip-box" style="background:#eef5ff;border-color:#c6dafc;"><div style="font-size:14px;font-weight:700;color:#0b57d0;">' + esc(t.serviceNote) + '</div></div>';
       html += '<button type="button" id="sendMsgBtn" style="width:100%;padding:13px;border:none;border-radius:12px;background:#0b57d0;color:#fff;font-size:15px;font-weight:700;cursor:pointer;">' + esc(t.submitBtn) + '</button>';
       html += '</div></div>';
     }
